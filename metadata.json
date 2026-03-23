@@ -1,0 +1,5 @@
+{
+  "name": "Skin care ai",
+  "description": "AI-powered skin analysis app that provides personalized skincare recommendations and exercises based on your age and photo.",
+  "requestFramePermissions": []
+}
